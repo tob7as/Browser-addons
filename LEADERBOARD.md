@@ -16,13 +16,13 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 
 | # | Name | Videos finished |
 | ---: | --- | ---: |
-| 1 | Toby | 11 |
+| 1 | Toby | 12 |
 
 ## Most sites visited
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 594 |
+| 1 | Toby | 638 |
 | 2 | ShadowGarden20 | 481 |
 | 3 | THE_noSkillguy | 31 |
 | 4 | FrostDelx | 30 |
