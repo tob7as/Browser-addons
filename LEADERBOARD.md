@@ -24,30 +24,34 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 | ---: | --- | ---: |
 | 1 | Toby | 638 |
 | 2 | ShadowGarden20 | 481 |
-| 3 | THE_noSkillguy | 31 |
-| 4 | FrostDelx | 30 |
-| 5 | CoolD | 9 |
+| 3 | FrostDelx | 148 |
+| 4 | Ironjaicer | 35 |
+| 5 | THE_noSkillguy | 31 |
+| 6 | CoolD | 9 |
 
 ## Best survival run
 
 | # | Name | Best survival run |
 | ---: | --- | ---: |
-| 1 | Toby | 28 words |
-| 2 | ShadowGarden20 | 27 words |
+| 1 | FrostDelx | 42 words |
+| 2 | Toby | 28 words |
+| 3 | ShadowGarden20 | 27 words |
 
 ## Best Guess the Site run
 
 | # | Name | Best guess the site run |
 | ---: | --- | ---: |
-| 1 | Toby | 6 |
-| 2 | THE_noSkillguy | 5 |
-| 3 | CoolD | 2 |
-| 4 | ShadowGarden20 | 1 |
+| 1 | FrostDelx | 9 |
+| 2 | Toby | 6 |
+| 3 | THE_noSkillguy | 5 |
+| 4 | CoolD | 2 |
+| 5 | ShadowGarden20 | 1 |
 
 ## Best typing speed
 
 | # | Name | Best typing speed |
 | ---: | --- | ---: |
-| 1 | FrostDelx | 86 WPM |
+| 1 | FrostDelx | 97 WPM |
 | 2 | Toby | 47 WPM |
 | 3 | ShadowGarden20 | 41 WPM |
+| 4 | Ironjaicer | 24 WPM |
