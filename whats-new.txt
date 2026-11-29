@@ -1,4 +1,5 @@
 Capri Browser 2.0.4
+• More light colours in her room: Ocean, Forest, Sunset, Violet, Red and Ice, next to Auto, Normal, Party, Cosy and Off. Use the light switch by the door or the Lights button.
 • Suggestions on your Speed Dial instead of Looked up lately: things Capri and the browser can do, new ones every time. Press one and she tells you how.
 • Games and leaderboards on your Speed Dial: a few games and this week's leaders sit in a strip at the bottom of the page. Press HIDE to take them off; Settings > Games brings them back.
 • Guess the Site and cookie pop-ups: a cookie notice can't cover the guess buttons any more. It's set aside while you guess and comes back after, so you can still answer it. Sites can't pop up "Sign in with Google" during the game either, since it gave the site away.
