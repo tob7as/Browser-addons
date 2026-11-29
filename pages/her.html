@@ -374,6 +374,8 @@ x.font='bold 28px '+F;x.fillText('OUTSIDE // '+p.toUpperCase().slice(0,20),32,52
 x.fillStyle='#fff';x.font='bold 118px '+F;x.fillText(temp||'--',28,172);
 x.fillStyle=wet?'#ff7ac8':C;x.font='bold 38px '+F;x.fillText(ch>0?ch+'% CHANCE OF RAIN':'NO RAIN COMING',32,234);
 x.font='bold 27px '+F;x.fillStyle='#e8f4f6';x.fillText(ch>0&&at?'AROUND '+at+' \u00b7 NEXT 12 HOURS':'NEXT 12 HOURS',32,278);
+x.save();x.translate(410,118);x.lineCap='round';x.lineJoin='round';if(wet){x.fillStyle='#ff7ac8';x.strokeStyle='#ff7ac8';x.lineWidth=7;x.beginPath();x.arc(0,0,66,Math.PI,0);for(var i=3;i>0;i--)x.arc(-66+(i*2-1)*22,0,22,0,Math.PI,true);x.fill();x.beginPath();x.moveTo(0,0);x.lineTo(0,62);x.arc(-14,62,14,0,Math.PI);x.stroke()}
+else{x.fillStyle='#ffd24a';x.strokeStyle='#ffd24a';x.lineWidth=8;x.beginPath();x.arc(0,8,32,0,7);x.fill();for(var j=0;j<8;j++){var a=j*Math.PI/4;x.beginPath();x.moveTo(Math.cos(a)*46,8+Math.sin(a)*46);x.lineTo(Math.cos(a)*64,8+Math.sin(a)*64);x.stroke()}}x.restore();
 WXT=tex(c,true)}
 function hello(){if(fresh.length){fresh.forEach(got);setTimeout(function(){say('Look what turned up. Straight on the shelf.')},900)}else setTimeout(function(){say(any(away>6?['Oh. You remember where I live.']:newDay?['Wipe your feet, choom.','You came over! I tidied. Sort of.','Come in, come in. Don\'t touch the goat.']:['Back already? I\'m flattered.','Make yourself at home. Not on my bed.']))},900)}
 function fail(why){roomOk=false;try{console.warn('room: '+why)}catch(e){}show()}
