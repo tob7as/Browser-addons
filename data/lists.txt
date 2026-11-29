@@ -109,7 +109,7 @@ say	lazy	Find it yourself choom..
 say	lazy	Ugh, you've got hands, choom.
 say	lazy	Nah, I'm on break. Scroll yourself.
 say	lazy	Mm... not right now, choom.
-say	hoards	TWENTY TABS?! Choom, my circuits are melting. Close some before I combust!
+say	hoards	FIFTEEN TABS?! That's my limit, choom. I'm closing your oldest one before I combust!
 say	hoards	This many tabs is a cry for help. I'm staging an intervention.
 say	hoards	My RAM is screaming. Your RAM is screaming. EVERYONE'S RAM is screaming!
 say	hoards	I've seen netrunners fry for less. Close. Some. Tabs.
@@ -202,6 +202,7 @@ tip	watch	Say "watch this page" or "tell me when the price drops". Capri checks 
 tip	formfill	Say "fill in this form with ...". Capri never fills in passwords, card, bank or ID numbers, outlines what she filled, and asks before sending.
 tip	readdiscord	With Discord open and signed in on a tab here (not the Discord app), Capri says who messaged you and only reads it out if you say yes. To reply she repeats your exact words and sends them only on another yes. Login codes are never read out.
 tip	skipask	When an ad, intro or recap can be skipped, Capri asks first, then presses Skip if you say yes.
+tip	safegfx	Runs Edge's engine without your graphics card. Turn it on if videos (YouTube, Netflix, Crunchyroll) or some sites crash Capri Browser, then restart it. Pages may scroll a little less smoothly.
 tip	mouse	When Capri clicks on a page, your real mouse pointer moves there so you can see what she's doing.
 tip	catchup	Come back to a tab that changed a lot after 3 minutes or more, and Capri asks if you want to know what's new. Never on video sites.
 tip	watchalong	While you watch a video, Capri chimes in with a reaction now and then.
