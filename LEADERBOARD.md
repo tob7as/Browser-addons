@@ -11,21 +11,23 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 | 1 | Toby | 12.2h |
 | 2 | ShadowGarden20 | 4.9h |
 | 3 | CoolD | 0.3h |
+| 4 | Ironjaicer | 0.1h |
 
 ## Most videos finished
 
 | # | Name | Videos finished |
 | ---: | --- | ---: |
-| 1 | Toby | 12 |
+| 1 | Toby | 19 |
+| 2 | Ironjaicer | 3 |
 
 ## Most sites visited
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 638 |
+| 1 | Toby | 781 |
 | 2 | ShadowGarden20 | 481 |
 | 3 | FrostDelx | 148 |
-| 4 | Ironjaicer | 35 |
+| 4 | Ironjaicer | 69 |
 | 5 | THE_noSkillguy | 31 |
 | 6 | CoolD | 9 |
 
@@ -41,8 +43,8 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 
 | # | Name | Best guess the site run |
 | ---: | --- | ---: |
-| 1 | FrostDelx | 9 |
-| 2 | Toby | 6 |
+| 1 | Toby | 9 |
+| 2 | FrostDelx | 9 |
 | 3 | THE_noSkillguy | 5 |
 | 4 | CoolD | 2 |
 | 5 | ShadowGarden20 | 1 |
