@@ -1,4 +1,5 @@
 Capri Browser 2.0.4
+• Screen-share friendly video (Settings > Video): turn it on and restart, and Crunchyroll, Netflix and other protected videos show in Discord, OBS or Teams screen shares instead of a black box, like in Chrome or Opera. Some sites may play at a lower quality with it on.
 • More light colours in her room: Ocean, Forest, Sunset, Violet, Red and Ice, next to Auto, Normal, Party, Cosy and Off. Use the light switch by the door or the Lights button.
 • Suggestions on your Speed Dial instead of Looked up lately: things Capri and the browser can do, new ones every time. Press one and she tells you how.
 • Games and leaderboards on your Speed Dial: a few games and this week's leaders sit in a strip at the bottom of the page. Press HIDE to take them off; Settings > Games brings them back.
