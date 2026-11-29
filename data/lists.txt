@@ -109,6 +109,30 @@ say	lazy	Find it yourself choom..
 say	lazy	Ugh, you've got hands, choom.
 say	lazy	Nah, I'm on break. Scroll yourself.
 say	lazy	Mm... not right now, choom.
+say	suggest	Find it cheaper|On a product page, say "find this cheaper" and I'll check other shops for a better price, choom.
+say	suggest	Discount codes|On a shop, say "find coupons" and I'll look for discount codes for it.
+say	suggest	Research anything|Say "research" and a topic. I'll dig through several sites in the background, then offer to bring it up or put it in your notes.
+say	suggest	Watch a page|Say "watch this page" and I'll tell you when it changes. Or "watch this page for when it's back in stock".
+say	suggest	Skip the ad|On a video, say "skip the ad", "skip 30 seconds" or "next video" and I'll do it.
+say	suggest	Pop a video out|Say "pop it out" and the video floats on top of everything while you do other stuff.
+say	suggest	Is this a scam?|On a page that looks sketchy, ask "is this a scam?" and I'll check it for you.
+say	suggest	Fact check|Say "fact check" and a claim, and I'll look it up across sites.
+say	suggest	Best picks|Say "best" and a thing, like "best gaming mouse", and I'll find top picks with prices.
+say	suggest	Compare tabs|Open a few products or pages and say "compare my tabs". I'll tell you which wins.
+say	suggest	Summarise a page|Say "summarise this page and add it to my notes" and it's in your notes.
+say	suggest	Read it to me|Say "read this page out loud" and I'll read it in my voice.
+say	suggest	Translate a page|Say "translate this page", or pick Translate this page from the menu.
+say	suggest	Find pictures|Say "find images of" and a thing: logos, pfps, wallpapers, memes.
+say	suggest	Something weird|Say "show me something weird" and I'll open a random fun site.
+say	suggest	Message on Discord|Turn on Discord in Settings, then say "message Sam on Discord hi". I always ask before sending.
+say	suggest	Fill in a form|Say "fill in this form with" and your details. I ask before sending it, and I never type passwords.
+say	suggest	Side by side|Say "split" to put this tab side by side with your last one.
+say	suggest	Remind me later|Say "remind me about this tonight" or "tomorrow" and I'll bring the page back up.
+say	suggest	What did I miss?|Back from a break in a video? Ask "what did I miss" and I'll catch you up.
+say	suggest	Wiki race|Race a friend to the same Wikipedia page from the Games page. Say "race help" if you get stuck.
+say	suggest	My room|Press Capri's room on the side, or ask to see my room, choom. There's a city outside, live weather and an arcade.
+say	suggest	Your week|Say "wrap up my week" and I'll sum up what you got up to in Capri Browser.
+say	suggest	Free up memory|Say "snooze my tabs" and I'll put the others to sleep so your PC runs faster.
 say	hoards	FIFTEEN TABS?! That's my limit, choom. I'm closing your oldest one before I combust!
 say	hoards	This many tabs is a cry for help. I'm staging an intervention.
 say	hoards	My RAM is screaming. Your RAM is screaming. EVERYONE'S RAM is screaming!

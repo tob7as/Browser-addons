@@ -1,4 +1,5 @@
 Capri Browser 2.0.3
+• Suggestions on your Speed Dial instead of Looked up lately: things Capri and the browser can do, new ones every time. Press one and she tells you how.
 • Games and leaderboards on your Speed Dial: a few games and this week's leaders sit under your tiles (beside them on wide screens). Press HIDE to take them off; Settings > Games brings them back.
 • Guess the Site and cookie pop-ups: a cookie notice can't cover the guess buttons any more. It's set aside while you guess and comes back after, so you can still answer it.
 • Safe graphics (Settings > Video): if videos or some sites crash Capri Browser on your PC, turn it on and restart. Capri suggests it if videos keep crashing.
