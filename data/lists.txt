@@ -203,6 +203,7 @@ tip	formfill	Say "fill in this form with ...". Capri never fills in passwords, c
 tip	readdiscord	With Discord open and signed in on a tab here (not the Discord app), Capri says who messaged you and only reads it out if you say yes. To reply she repeats your exact words and sends them only on another yes. Login codes are never read out.
 tip	skipask	When an ad, intro or recap can be skipped, Capri asks first, then presses Skip if you say yes.
 tip	safegfx	Runs Edge's engine without your graphics card. Turn it on if videos (YouTube, Netflix, Crunchyroll) or some sites crash Capri Browser, then restart it. Pages may scroll a little less smoothly.
+tip	dialhub	A few games and this week's leaders under your Speed Dial tiles (beside them on wide screens). Press HIDE on it, or turn this off, if you don't want them there.
 tip	mouse	When Capri clicks on a page, your real mouse pointer moves there so you can see what she's doing.
 tip	catchup	Come back to a tab that changed a lot after 3 minutes or more, and Capri asks if you want to know what's new. Never on video sites.
 tip	watchalong	While you watch a video, Capri chimes in with a reaction now and then.
