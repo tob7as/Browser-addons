@@ -1,7 +1,7 @@
 Capri Browser 2.0.3
 • Suggestions on your Speed Dial instead of Looked up lately: things Capri and the browser can do, new ones every time. Press one and she tells you how.
 • Games and leaderboards on your Speed Dial: a few games and this week's leaders sit in a strip at the bottom of the page. Press HIDE to take them off; Settings > Games brings them back.
-• Guess the Site and cookie pop-ups: a cookie notice can't cover the guess buttons any more. It's set aside while you guess and comes back after, so you can still answer it.
+• Guess the Site and cookie pop-ups: a cookie notice can't cover the guess buttons any more. It's set aside while you guess and comes back after, so you can still answer it. Sites can't pop up "Sign in with Google" during the game either, since it gave the site away.
 • Safe graphics (Settings > Video): if videos or some sites crash Capri Browser on your PC, turn it on and restart. Capri suggests it if videos keep crashing.
 • Capri remembers what she said: ask her about a game result or the route she checked in a Wiki race, and she knows.
 • Tab dragon: the award is for 15 tabs now, the most Capri Browser keeps open (it closes the oldest after that), and her too-many-tabs warning comes then too.
