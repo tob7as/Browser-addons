@@ -16,16 +16,23 @@ _Nobody yet. Be the first!_
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 1 |
+| 1 | FrostDelx | 9 |
+| 2 | Toby | 1 |
 
 ## Best survival run
 
-_Nobody yet. Be the first!_
+| # | Name | Best survival run |
+| ---: | --- | ---: |
+| 1 | FrostDelx | 49 words |
 
 ## Best Guess the Site run
 
-_Nobody yet. Be the first!_
+| # | Name | Best guess the site run |
+| ---: | --- | ---: |
+| 1 | FrostDelx | 2 |
 
 ## Best typing speed
 
-_Nobody yet. Be the first!_
+| # | Name | Best typing speed |
+| ---: | --- | ---: |
+| 1 | FrostDelx | 106 WPM |
