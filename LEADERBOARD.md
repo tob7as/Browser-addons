@@ -10,14 +10,16 @@ _Nobody yet. Be the first!_
 
 ## Most videos finished
 
-_Nobody yet. Be the first!_
+| # | Name | Videos finished |
+| ---: | --- | ---: |
+| 1 | Toby | 1 |
 
 ## Most sites visited
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | FrostDelx | 9 |
-| 2 | Toby | 1 |
+| 1 | Toby | 11 |
+| 2 | FrostDelx | 9 |
 
 ## Best survival run
 
@@ -29,10 +31,12 @@ _Nobody yet. Be the first!_
 
 | # | Name | Best guess the site run |
 | ---: | --- | ---: |
-| 1 | FrostDelx | 2 |
+| 1 | Toby | 6 |
+| 2 | FrostDelx | 2 |
 
 ## Best typing speed
 
 | # | Name | Best typing speed |
 | ---: | --- | ---: |
 | 1 | FrostDelx | 106 WPM |
+| 2 | Toby | 56 WPM |
