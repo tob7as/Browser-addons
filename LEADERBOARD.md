@@ -8,23 +8,24 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 
 | # | Name | Hours watched |
 | ---: | --- | ---: |
-| 1 | FrostDelx | 2.1h |
-| 2 | ShadowGarden20 | 1.2h |
+| 1 | ShadowGarden20 | 2.6h |
+| 2 | FrostDelx | 2.1h |
 
 ## Most videos finished
 
 | # | Name | Videos finished |
 | ---: | --- | ---: |
-| 1 | Toby | 23 |
+| 1 | Toby | 26 |
 | 2 | ShadowGarden20 | 4 |
 
 ## Most sites visited
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 711 |
-| 2 | ShadowGarden20 | 124 |
-| 3 | FrostDelx | 77 |
+| 1 | Toby | 801 |
+| 2 | ShadowGarden20 | 147 |
+| 3 | FrostDelx | 99 |
+| 4 | THE_noSkillguy | 4 |
 
 ## Best survival run
 
