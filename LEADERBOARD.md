@@ -22,7 +22,7 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 859 |
+| 1 | Toby | 1045 |
 | 2 | ShadowGarden20 | 147 |
 | 3 | FrostDelx | 99 |
 | 4 | THE_noSkillguy | 6 |
