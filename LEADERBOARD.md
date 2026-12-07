@@ -6,43 +6,26 @@ To join, open **Games** in Capri Browser, add a leaderboard name and press **Sen
 
 ## Most hours watched
 
-| # | Name | Hours watched |
-| ---: | --- | ---: |
-| 1 | ShadowGarden20 | 2.6h |
-| 2 | FrostDelx | 2.1h |
+_Nobody yet. Be the first!_
 
 ## Most videos finished
 
-| # | Name | Videos finished |
-| ---: | --- | ---: |
-| 1 | Toby | 36 |
-| 2 | ShadowGarden20 | 4 |
+_Nobody yet. Be the first!_
 
 ## Most sites visited
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 1329 |
-| 2 | ShadowGarden20 | 147 |
-| 3 | FrostDelx | 99 |
-| 4 | THE_noSkillguy | 6 |
+| 1 | Toby | 4 |
 
 ## Best survival run
 
-| # | Name | Best survival run |
-| ---: | --- | ---: |
-| 1 | FrostDelx | 49 words |
+_Nobody yet. Be the first!_
 
 ## Best Guess the Site run
 
-| # | Name | Best guess the site run |
-| ---: | --- | ---: |
-| 1 | Toby | 6 |
-| 2 | FrostDelx | 2 |
+_Nobody yet. Be the first!_
 
 ## Best typing speed
 
-| # | Name | Best typing speed |
-| ---: | --- | ---: |
-| 1 | FrostDelx | 106 WPM |
-| 2 | Toby | 56 WPM |
+_Nobody yet. Be the first!_
