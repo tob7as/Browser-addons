@@ -18,7 +18,7 @@ _Nobody yet. Be the first!_
 
 | # | Name | Sites visited |
 | ---: | --- | ---: |
-| 1 | Toby | 95 |
+| 1 | Toby | 135 |
 | 2 | FrostDelx | 2 |
 
 ## Best survival run
