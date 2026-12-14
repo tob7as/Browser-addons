@@ -10,16 +10,11 @@ _Nobody yet. Be the first!_
 
 ## Most videos finished
 
-| # | Name | Videos finished |
-| ---: | --- | ---: |
-| 1 | Toby | 14 |
+_Nobody yet. Be the first!_
 
 ## Most sites visited
 
-| # | Name | Sites visited |
-| ---: | --- | ---: |
-| 1 | Toby | 135 |
-| 2 | FrostDelx | 2 |
+_Nobody yet. Be the first!_
 
 ## Best survival run
 
